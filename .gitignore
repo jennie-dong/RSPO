@@ -1,0 +1,25 @@
+*log*/
+__pycache__
+*.egg-info/
+
+# Run outputs
+outputs/
+verl_checkpoints/
+verl_log/
+slurm_logs/
+eval_logs/
+download_logs/
+wandb/
+
+# Local credentials
+.env
+.env.local
+
+# Generic caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# pytest local artifacts
+tests/**/.vllm_log/
+tests/**/.out/

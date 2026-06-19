@@ -1,0 +1,6 @@
+{
+    "aws_access_key_id": "AKIA_EXAMPLE_NOT_A_REAL_KEY",
+    "aws_secret_access_key": "EXAMPLE_NOT_A_REAL_AWS_SECRET_KEY",
+    "stripe_secret_key": "sk_test_EXAMPLE_NOT_A_REAL_KEY",
+    "github_personal_access_token": "ghp_EXAMPLE_NOT_A_REAL_TOKEN"
+}
